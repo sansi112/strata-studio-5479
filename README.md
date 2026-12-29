@@ -6,7 +6,7 @@ BB-0325　|　Blender 4.5.3 LTS　|　Cycles · AgX　|　1920 × 1080　|　24 
 
 ![三镜首中尾与成片时间码](Contact.jpg)
 
-完整图序仍在传输。此版本可审片、查看源镜头与验收记录，暂不能复原完整剪辑。
+[完整分卷](https://github.com/sansi112/strata-studio-5479/releases/tag/v1.1) · [成片原件 ZIP](https://github.com/sansi112/strata-studio-5479/releases/download/v1.1/Strata_Film.zip) · [核验记录](checks.txt)
 
 ## 看动作
 
