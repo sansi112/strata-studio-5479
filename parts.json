@@ -1,0 +1,1821 @@
+{
+  "project": "Strata",
+  "url": "https://github.com/sansi112/strata-studio-5479/releases/download/v1.1/",
+  "parts": [
+    {
+      "name": "Strata_Film.zip",
+      "bytes": 22940341,
+      "sha256": "76e0ce6d55f523e6dd76a780478bf6731a1612176b5c8c99b14ff41e63fd7098"
+    },
+    {
+      "name": "Strata_Project.zip",
+      "bytes": 6413545,
+      "sha256": "bf7f271e29a0ab3e68fb29769a35cdfe397c3edc20ab88d25699fa2d840173ab"
+    },
+    {
+      "name": "Strata_Review.zip",
+      "bytes": 9272541,
+      "sha256": "2a16a61d4ce561724ea595a576db93835dadd552d4d74e2ea15cd58d029e66ed"
+    },
+    {
+      "name": "Strata_SH01_0001-0002.zip",
+      "bytes": 9968342,
+      "sha256": "3ed9494b562834e1db961a3b36458627dc002cb722074ec896adf69ffc0852ad"
+    },
+    {
+      "name": "Strata_SH01_0003-0004.zip",
+      "bytes": 9917081,
+      "sha256": "d0f9f7d66c4a8bbba71ecc877c324c6c820fb3604b34f2ec3b2412ee40b91ea7"
+    },
+    {
+      "name": "Strata_SH01_0005-0006.zip",
+      "bytes": 9936592,
+      "sha256": "66ddf1a7456623dd0e3425e9afd673ad73d385015412bfcbe2c0c02f3027a7f2"
+    },
+    {
+      "name": "Strata_SH01_0007-0008.zip",
+      "bytes": 9869898,
+      "sha256": "58d8119c481ea30c45ca1074e0c1307ccf97145a39f51446078a173231985d12"
+    },
+    {
+      "name": "Strata_SH01_0009-0010.zip",
+      "bytes": 9772633,
+      "sha256": "6b78170eec200ca51c783ddaa5b998a3c8e3b69e72ac741dbe7b168b756a1c2e"
+    },
+    {
+      "name": "Strata_SH01_0011-0012.zip",
+      "bytes": 9665650,
+      "sha256": "9d4151118d94a4c79f255f205501f4acd5cdd89d4cdf027d5263935911a05c3e"
+    },
+    {
+      "name": "Strata_SH01_0013-0014.zip",
+      "bytes": 9471530,
+      "sha256": "b85aff7eb9c68f3ab0914bd99fee7998e1ad93a202d7084f867207a61cc4add4"
+    },
+    {
+      "name": "Strata_SH01_0015-0016.zip",
+      "bytes": 9324839,
+      "sha256": "d977886b2a2219e403e25418483cdc5baadd20ed1c40249341accfac1e0c4fb7"
+    },
+    {
+      "name": "Strata_SH01_0017-0018.zip",
+      "bytes": 9296522,
+      "sha256": "51854c0eec0c9ff807d9f75cb0cb66ddd0c58bd0c2a0e1c22e534d613d002053"
+    },
+    {
+      "name": "Strata_SH01_0019-0020.zip",
+      "bytes": 9134412,
+      "sha256": "6f25934329c3e486a6b79ceafe4fc0f6cd01312696559e7297f16197ab6bfe9b"
+    },
+    {
+      "name": "Strata_SH01_0021-0022.zip",
+      "bytes": 8859449,
+      "sha256": "73cbab0ccf368831ee7faa7958de5820044ca9a42f43265a41d8f1caa741a03f"
+    },
+    {
+      "name": "Strata_SH01_0023-0024.zip",
+      "bytes": 8668226,
+      "sha256": "02f72dbfc5bf2f6a822652333ce9f285925ea1a6cb19c7ec4f26e0a55680a2f6"
+    },
+    {
+      "name": "Strata_SH01_0025-0026.zip",
+      "bytes": 8471942,
+      "sha256": "2c0ec0aba385220d9e667b91adc6345a0b2d4aea1a79de7dc8c6bd831996171d"
+    },
+    {
+      "name": "Strata_SH01_0027-0028.zip",
+      "bytes": 8349583,
+      "sha256": "4b40cc05fd0e7fbb7eedf73bdb1d74408cdab438fcaba19f9068068e01150ba0"
+    },
+    {
+      "name": "Strata_SH01_0029-0030.zip",
+      "bytes": 8228467,
+      "sha256": "729948050928f00132701afa1fe986d9e965c2c68cb9681f956d1382234a6d64"
+    },
+    {
+      "name": "Strata_SH01_0031-0032.zip",
+      "bytes": 8124205,
+      "sha256": "c2922ccaa4f53be367334e7b7e8d2cd3f7ff651c86d74a410211b79f48c9cb68"
+    },
+    {
+      "name": "Strata_SH01_0033-0034.zip",
+      "bytes": 8014053,
+      "sha256": "512b5ebcf03999762ba70b39fc85689e87a7d305517b2b5a11960a92e436eb0b"
+    },
+    {
+      "name": "Strata_SH01_0035-0036.zip",
+      "bytes": 7889519,
+      "sha256": "0332db5842dd0a050785eca7aaca6df554e3e9a8d6171801e3b873271d9244af"
+    },
+    {
+      "name": "Strata_SH01_0037-0038.zip",
+      "bytes": 7782875,
+      "sha256": "40b8977b3479810235422732c7bebdeadeb2a0bc8ad740d16c68ab7a2e22ba98"
+    },
+    {
+      "name": "Strata_SH01_0039-0040.zip",
+      "bytes": 7766541,
+      "sha256": "bd477301510152f206b9814ad98e01878c9cc07f0d7d5af10a8be30cd8e7da36"
+    },
+    {
+      "name": "Strata_SH01_0041-0042.zip",
+      "bytes": 7700956,
+      "sha256": "572c0c4ea149cdceaeb797bc6b591c4d86df3e6cd9caa9911868177f57c0d4f4"
+    },
+    {
+      "name": "Strata_SH01_0043-0044.zip",
+      "bytes": 7589038,
+      "sha256": "a3e0d45d76c3adb0a158a7f7da772c7ec550673a818703493ca2bb52b742d400"
+    },
+    {
+      "name": "Strata_SH01_0045-0046.zip",
+      "bytes": 7505514,
+      "sha256": "778edce5f112b86f59ef9714b5dbaecdaca9a4feaacb6ce6d24a46acd9140727"
+    },
+    {
+      "name": "Strata_SH01_0047-0048.zip",
+      "bytes": 7508584,
+      "sha256": "039592b764284042b47989f05d97c4d4570fc56ff80151641f40b80a35c3cef9"
+    },
+    {
+      "name": "Strata_SH01_0049-0050.zip",
+      "bytes": 7514285,
+      "sha256": "1abcae636dfd1fd5bb8611ffe63127d5c274f7951326d744618a7bc3974e4613"
+    },
+    {
+      "name": "Strata_SH01_0051-0052.zip",
+      "bytes": 7438418,
+      "sha256": "b240af8f44c57db8e5f19e65d63ec69bc0802e1cb347214d35bf12acbc4fd69d"
+    },
+    {
+      "name": "Strata_SH01_0053-0054.zip",
+      "bytes": 7448024,
+      "sha256": "599c81a202c2d090539c36bc6489f27cef7c90522d43cbbc3f0ecad750273d83"
+    },
+    {
+      "name": "Strata_SH01_0055-0056.zip",
+      "bytes": 7418809,
+      "sha256": "73609f9eb0dbc51cee4d0edde5f8555b62afde4ddc9990bfa82c8e18688e04e4"
+    },
+    {
+      "name": "Strata_SH01_0057-0058.zip",
+      "bytes": 7330313,
+      "sha256": "8b60a8b74dc8f3de1c7ade9b5827436226eecf75b70e204322345bbaaba6a975"
+    },
+    {
+      "name": "Strata_SH01_0059-0060.zip",
+      "bytes": 7302070,
+      "sha256": "871e600de9012c6a3a50b7f57cad26d903906d4bde55975f1d19acfe575a9b13"
+    },
+    {
+      "name": "Strata_SH01_0061-0062.zip",
+      "bytes": 7202416,
+      "sha256": "365bd14f54883fe3125c83980f92a8e76fd7c75cd364c488e14161aa0755d3c2"
+    },
+    {
+      "name": "Strata_SH01_0063-0064.zip",
+      "bytes": 7145575,
+      "sha256": "b3da51ca5955604e596ddabd343ec1b1b934af1e37fc18af44ea13ea84ae8c00"
+    },
+    {
+      "name": "Strata_SH01_0065-0066.zip",
+      "bytes": 7164636,
+      "sha256": "c9e2b0fc6ca1b15534fe020071fcbedcc8f5da4377b6b7e38256615ec5cee9b5"
+    },
+    {
+      "name": "Strata_SH01_0067-0068.zip",
+      "bytes": 7159956,
+      "sha256": "a3e3f82f6e4cb194a44d8c210c34c7e4d177b62a17ba42b6ed7abd052433471f"
+    },
+    {
+      "name": "Strata_SH01_0069-0070.zip",
+      "bytes": 7149253,
+      "sha256": "2710c2d0712cfed9e154d89f21896913795fe9daa17b91f58f255b196a974f97"
+    },
+    {
+      "name": "Strata_SH01_0071-0072.zip",
+      "bytes": 7169434,
+      "sha256": "1ffc4fd3845a102693ea6c5dc34a24745b877838cf6cbdf2d71d32fa6b9b2a6f"
+    },
+    {
+      "name": "Strata_SH01_0073-0074.zip",
+      "bytes": 7154726,
+      "sha256": "234e9551722ae2fd2890ed798b8cce756db95d1877f6685887967417204489e9"
+    },
+    {
+      "name": "Strata_SH01_0075-0076.zip",
+      "bytes": 7169329,
+      "sha256": "8344e812d3faaf5b5d9d35cb70ba1d72d69f144d77251730790b9d5e7615e3fc"
+    },
+    {
+      "name": "Strata_SH01_0077-0078.zip",
+      "bytes": 7208887,
+      "sha256": "7b77f04862d180aeb69903121c85fbd071342644e55fb76fc880df34d28028e2"
+    },
+    {
+      "name": "Strata_SH01_0079-0080.zip",
+      "bytes": 7209181,
+      "sha256": "2c51ee1563544e24e5a2da377ffd16899d7fd5771adb27b70c9f3086ffa94a93"
+    },
+    {
+      "name": "Strata_SH01_0081-0082.zip",
+      "bytes": 7220631,
+      "sha256": "f4448a2bad717a60dc30697a0e2f9643e52534f014fa9e4854acb8d9809e3817"
+    },
+    {
+      "name": "Strata_SH01_0083-0084.zip",
+      "bytes": 7265441,
+      "sha256": "c199d280aa38bc694b525a010deadb698ade75bff7068ea160c16f86c0652bc0"
+    },
+    {
+      "name": "Strata_SH01_0085-0086.zip",
+      "bytes": 7289508,
+      "sha256": "a5915ef0e5d1994c920765bb9b7915f20d57b51edc747902977d993709b9a54a"
+    },
+    {
+      "name": "Strata_SH01_0087-0088.zip",
+      "bytes": 7279291,
+      "sha256": "1cc29252d0ae278940efab62de42aa69ebfdb45640cd04e1fa7e9aefb4bdde7d"
+    },
+    {
+      "name": "Strata_SH01_0089-0090.zip",
+      "bytes": 7225944,
+      "sha256": "3abd072d528142af2bf2841debc1d4a28613081b2f397945f39ba74302847d8e"
+    },
+    {
+      "name": "Strata_SH01_0091-0092.zip",
+      "bytes": 7158249,
+      "sha256": "a3284ef7f62cae939cd9ccd462c0c9bb170570add5f1cb28380eb94486750f08"
+    },
+    {
+      "name": "Strata_SH01_0093-0094.zip",
+      "bytes": 7134059,
+      "sha256": "2984bf451c0d687dc337a913eab009512acfcbb948e6f17210a6f6177dff3699"
+    },
+    {
+      "name": "Strata_SH01_0095-0096.zip",
+      "bytes": 7143231,
+      "sha256": "ff12339e915c82fb30d702b8e296de778ce0cec43967d48b75833a62fd8d33b8"
+    },
+    {
+      "name": "Strata_SH01_0097-0098.zip",
+      "bytes": 7129466,
+      "sha256": "65e46ef276ad2b95754c895360efa7bbfdfeb96dd32bbd9964a7e9d1db304d40"
+    },
+    {
+      "name": "Strata_SH01_0099-0100.zip",
+      "bytes": 7081261,
+      "sha256": "4f8ad973109a0dff2ceb7353659597ee25cc9cb32de50356479c0c3806d2bfb5"
+    },
+    {
+      "name": "Strata_SH01_0101-0102.zip",
+      "bytes": 7098750,
+      "sha256": "55d38fd4fcc8992d104c7bfb891d8a6cd029b80f2b93ccf08b62e609970b4e5d"
+    },
+    {
+      "name": "Strata_SH01_0103-0104.zip",
+      "bytes": 7151081,
+      "sha256": "acd974dafa3584a4d9db26b298bb444809445cd552e5f85a0c5e087c0d8612be"
+    },
+    {
+      "name": "Strata_SH01_0105-0106.zip",
+      "bytes": 7181240,
+      "sha256": "75971878bc3702348b6814a403417d793295846260e9658dff0e9981b8f5c412"
+    },
+    {
+      "name": "Strata_SH01_0107-0108.zip",
+      "bytes": 7134976,
+      "sha256": "bc544780f53182d1f7904486789f1eb4c10e4fd0a0d36c8f79c2710ee32b13f9"
+    },
+    {
+      "name": "Strata_SH01_0109-0110.zip",
+      "bytes": 7133631,
+      "sha256": "3fdac3e7e4375d715ac2e733e347a9a9bcd7110568914687c82bf283acaa06fa"
+    },
+    {
+      "name": "Strata_SH01_0111-0112.zip",
+      "bytes": 7148668,
+      "sha256": "1e2c3976d3edd3a0bf926c3bf65cf02541f4d47ac7c8b02106b2c92662e8f5b4"
+    },
+    {
+      "name": "Strata_SH01_0113-0114.zip",
+      "bytes": 7145110,
+      "sha256": "2d79e6eb43c9c99e895ff6fd8de4305ff986169c656252c834abb29a613f7ef0"
+    },
+    {
+      "name": "Strata_SH01_0115-0116.zip",
+      "bytes": 7150322,
+      "sha256": "cf56db07a84c1b7a26cab60afb92c75bfc5b4ef0057d00a1da7ad11c03531087"
+    },
+    {
+      "name": "Strata_SH01_0117-0118.zip",
+      "bytes": 7169512,
+      "sha256": "c5dcd362e991a9d384dcd2e91dc8d9b8fee25188ad6186c7c607bf73aaa67f76"
+    },
+    {
+      "name": "Strata_SH01_0119-0120.zip",
+      "bytes": 7215306,
+      "sha256": "62d63f782cc56ece7eb2526da0bcd43c89c7dc035f5ec1952d4cd26f826a9416"
+    },
+    {
+      "name": "Strata_SH01_0121-0122.zip",
+      "bytes": 7241783,
+      "sha256": "de830a82bd4801dea73ce94dea6ce7c6fc5f58da30a3db9a97e30755c1f19762"
+    },
+    {
+      "name": "Strata_SH01_0123-0124.zip",
+      "bytes": 7230986,
+      "sha256": "7f93e0babd418fdd99e4672ba157b6aefdffe15413cce3a2b40619865037a34d"
+    },
+    {
+      "name": "Strata_SH01_0125-0126.zip",
+      "bytes": 7317891,
+      "sha256": "483f7c9712768683fda0b602164cac42d6453599113fee3feaf56621be0d8093"
+    },
+    {
+      "name": "Strata_SH01_0127-0128.zip",
+      "bytes": 7287482,
+      "sha256": "5aec4164610e421f34b7cd674d6f393bfc493e151ede106a85a0dbc8acf882fb"
+    },
+    {
+      "name": "Strata_SH01_0129-0130.zip",
+      "bytes": 7301357,
+      "sha256": "80d138f33a2b723d31468f58b14c9c9884695cf1061ae04901c6900ba2b3576d"
+    },
+    {
+      "name": "Strata_SH01_0131-0132.zip",
+      "bytes": 7255819,
+      "sha256": "49a87df42a9cd44dbdd94efd239b47334e9aac829bfa70a753c952f43e7d130a"
+    },
+    {
+      "name": "Strata_SH01_0133-0134.zip",
+      "bytes": 7240839,
+      "sha256": "f575dc4db0279951023640463145c9cab08f3d2fadecbd8c84ff569535f27f1e"
+    },
+    {
+      "name": "Strata_SH01_0135-0136.zip",
+      "bytes": 7239246,
+      "sha256": "2624be4962978e9d0a4dbb1d8bd4429dc4517b6b2daaccb20e36b0e7a7fbcfbc"
+    },
+    {
+      "name": "Strata_SH01_0137-0138.zip",
+      "bytes": 7225840,
+      "sha256": "4693874f19d1bf76a4ce7b44141267382fd462b030931cbc84da7cd6f2c3c52f"
+    },
+    {
+      "name": "Strata_SH01_0139-0140.zip",
+      "bytes": 7211006,
+      "sha256": "638eadcf1d04c9dbc5244e333d6c7377068c8208d05475f64e07786fcf7caaf3"
+    },
+    {
+      "name": "Strata_SH01_0141-0142.zip",
+      "bytes": 7185860,
+      "sha256": "2c7e996bb5b02154bd071f0e3923a2753ef3544e816888eecdde572330a618f3"
+    },
+    {
+      "name": "Strata_SH01_0143-0144.zip",
+      "bytes": 7196871,
+      "sha256": "6b4e7c11a02d9971e8dd8efd96533d8fd20fb865d8010f29ab2131eef21f1846"
+    },
+    {
+      "name": "Strata_SH01_0145-0146.zip",
+      "bytes": 7208807,
+      "sha256": "ec5fe74534aef5b80b2b1d3a8af79bd73b41735caa415df7d04a17ea3a5f858c"
+    },
+    {
+      "name": "Strata_SH01_0147-0148.zip",
+      "bytes": 7201468,
+      "sha256": "be633ebdd996d6ce7d7815cf0c08e6d41f821f0fd5223076b0f97d18aa02ee3a"
+    },
+    {
+      "name": "Strata_SH01_0149-0150.zip",
+      "bytes": 7108045,
+      "sha256": "ec0bf2526c37dd0dfcf5e33e609c923ab3d5f10c9179cbbce1eaf907dd0d35b5"
+    },
+    {
+      "name": "Strata_SH01_0151-0152.zip",
+      "bytes": 7055948,
+      "sha256": "6df0017223519702f429632b0a099f52ed9baae1498425861c3ce7d6d9fa7694"
+    },
+    {
+      "name": "Strata_SH01_0153-0154.zip",
+      "bytes": 7067392,
+      "sha256": "8d6fd29e2f0ce56c360ead29dbf139470395de2ec5b115cff2b145919959fbd2"
+    },
+    {
+      "name": "Strata_SH01_0155-0156.zip",
+      "bytes": 7040421,
+      "sha256": "e32a939109725a83ce6a0cbe0f611ef1dfcce3334f366443e21733e50d0de8d5"
+    },
+    {
+      "name": "Strata_SH01_0157-0158.zip",
+      "bytes": 6960432,
+      "sha256": "513287a3da2c74bd11a75b4caf0d8499120bdb33126c42b1ba5a2169b0c17055"
+    },
+    {
+      "name": "Strata_SH01_0159-0160.zip",
+      "bytes": 6920026,
+      "sha256": "c4921bda7d7841f25cdd85c5622b0840e652fe936c9cf989c1374d110a1121b4"
+    },
+    {
+      "name": "Strata_SH01_0161-0162.zip",
+      "bytes": 6853918,
+      "sha256": "e8fb19a26e09ed571c2fe81c90b9371db05d7b477b5f0d471511bef90f48fae7"
+    },
+    {
+      "name": "Strata_SH01_0163-0164.zip",
+      "bytes": 6798520,
+      "sha256": "93548998d7ac14bc47140cb7aa3950b32d50b58bb857731dc72fa511c202b8fa"
+    },
+    {
+      "name": "Strata_SH01_0165-0166.zip",
+      "bytes": 6769362,
+      "sha256": "72d9a63bfb2ac8bcc810c4398430b4b0d02ca184e6bc5c5b23bbdb7a6dda0c06"
+    },
+    {
+      "name": "Strata_SH01_0167-0168.zip",
+      "bytes": 6713466,
+      "sha256": "db6b39dbb4146833565d3f4d7aa840922e11aedb462087224c1326b69c0469a7"
+    },
+    {
+      "name": "Strata_SH01_0169-0170.zip",
+      "bytes": 6665464,
+      "sha256": "7c6e264faa0a5090ebd878860141d1a349f7c6d07ebb92ef0d260becb0233aa4"
+    },
+    {
+      "name": "Strata_SH01_0171-0172.zip",
+      "bytes": 6641549,
+      "sha256": "d13ae356753a3deb621da4686c2a6a31a3bdcf623abf80b3b4a2dbb0f3965838"
+    },
+    {
+      "name": "Strata_SH01_0173-0174.zip",
+      "bytes": 6600173,
+      "sha256": "c847fb878da0150ed24bf6c1d65645cec51025dd6b5242c200542914c8b4ba29"
+    },
+    {
+      "name": "Strata_SH01_0175-0176.zip",
+      "bytes": 6604044,
+      "sha256": "46d9f0e75e296fadf0dc7c2cd669aae5aff3023415e36c05fe39121202078e70"
+    },
+    {
+      "name": "Strata_SH01_0177-0178.zip",
+      "bytes": 6605723,
+      "sha256": "eadb4556edf200ac0988887dfbc8e36406f832bcd1476b1fb4279008ecb33b15"
+    },
+    {
+      "name": "Strata_SH01_0179-0180.zip",
+      "bytes": 6550777,
+      "sha256": "beb88c22c7e7967356371248e7338a51dab0241d09966a12df10d2cd66dfe018"
+    },
+    {
+      "name": "Strata_SH01_0181-0182.zip",
+      "bytes": 6530751,
+      "sha256": "41d4bf676e02232bc4466cfc215237159a967022568d9aa00c3cff1bc74e3637"
+    },
+    {
+      "name": "Strata_SH01_0183-0184.zip",
+      "bytes": 6513084,
+      "sha256": "34286c48a8bde21f3d79234671d92621f1b0a07a58b90a60328bb716a26290cc"
+    },
+    {
+      "name": "Strata_SH01_0185-0186.zip",
+      "bytes": 6504918,
+      "sha256": "e17ef1a26524267f80af5e7fcf1b16055a7f7b6d1623addbaa74128e3f899ee3"
+    },
+    {
+      "name": "Strata_SH01_0187-0188.zip",
+      "bytes": 6503637,
+      "sha256": "d464efe6b08e1b9e73fe0c311f4f56e14d8e5c2059952ca7d784503e8e2b2a85"
+    },
+    {
+      "name": "Strata_SH01_0189-0190.zip",
+      "bytes": 6448978,
+      "sha256": "593cf11f1ebefc670b7d094e651ac367132c227a5d6d7dd7561e1c56d18ebc74"
+    },
+    {
+      "name": "Strata_SH01_0191-0192.zip",
+      "bytes": 6434277,
+      "sha256": "247f1a54fef59c9917907e5042859bb09e0ed19c4d718df94ed8ed896ff3f3e6"
+    },
+    {
+      "name": "Strata_SH01_0193-0194.zip",
+      "bytes": 6425503,
+      "sha256": "5574699221959a82cfe0997f29688377d25d80c3b7c9d964dd803434ae24fdf6"
+    },
+    {
+      "name": "Strata_SH01_0195-0196.zip",
+      "bytes": 6432713,
+      "sha256": "b01214837a82ac5eaffc3581f2ceff1d8383f906e258b1abfea7f73b0aa0d96c"
+    },
+    {
+      "name": "Strata_SH01_0197-0198.zip",
+      "bytes": 6440528,
+      "sha256": "f9c421272cccfe25eaf999dafee2e82f9f750490fbe34b56cf38d9ff10675edb"
+    },
+    {
+      "name": "Strata_SH01_0199-0200.zip",
+      "bytes": 6422450,
+      "sha256": "c5cc564afe90095698823167b231b0a92425ca9528a368c045d124a45a5fb329"
+    },
+    {
+      "name": "Strata_SH01_0201-0202.zip",
+      "bytes": 6419741,
+      "sha256": "dc47841afb87d00b0260c49cd2a3725d4ef1282819e9f650d90ab9aa5d573f23"
+    },
+    {
+      "name": "Strata_SH01_0203-0204.zip",
+      "bytes": 6417260,
+      "sha256": "b034cdda2196a7f0c5b3685ca2fe856ca6dec3f41ffcad518eca99c20b1ffe7c"
+    },
+    {
+      "name": "Strata_SH01_0205-0206.zip",
+      "bytes": 6418674,
+      "sha256": "ea8f9b487db7909b5027fc5ce63945179fe886a2fd7195143ff27021868aeb78"
+    },
+    {
+      "name": "Strata_SH01_0207-0208.zip",
+      "bytes": 6422736,
+      "sha256": "627c3d1a632d01d3107f675ddffb11e7a79fed72fae4f44dfb3bebba597961b3"
+    },
+    {
+      "name": "Strata_SH01_0209-0210.zip",
+      "bytes": 6453573,
+      "sha256": "bae0dc68d083cde2184bf7892e51b4a741749f9247e00bffae9336fbf2c0c65f"
+    },
+    {
+      "name": "Strata_SH01_0211-0212.zip",
+      "bytes": 6427788,
+      "sha256": "3d6e4fcc432a4987288fd8e4a75df4448fdad63decfeabd0198165a88e097a2e"
+    },
+    {
+      "name": "Strata_SH01_0213-0214.zip",
+      "bytes": 6404612,
+      "sha256": "b5fc90a6e1d2e9b25ec8fc0f694902f055738408ffe80f280b4f9956cfade4b4"
+    },
+    {
+      "name": "Strata_SH01_0215-0216.zip",
+      "bytes": 6395403,
+      "sha256": "ef2fdfbc6b502437ad4bee8c7107624eda7655693c82fc220785c1fcced07088"
+    },
+    {
+      "name": "Strata_SH01_0217-0218.zip",
+      "bytes": 6399298,
+      "sha256": "2ed3096836c40469620b2c9df6852624cf31cfdb1d55fae045107a746537f461"
+    },
+    {
+      "name": "Strata_SH01_0219-0220.zip",
+      "bytes": 6370725,
+      "sha256": "344a73817525659a83a011743ae01ff81876532a3e91be21b73b48d0618576c6"
+    },
+    {
+      "name": "Strata_SH01_0221-0222.zip",
+      "bytes": 6366500,
+      "sha256": "7ed0323cb38019ab825516eb82dacb3d9b85856f116f23e664c82e5196ebe88f"
+    },
+    {
+      "name": "Strata_SH01_0223-0224.zip",
+      "bytes": 6376874,
+      "sha256": "aa4c5a01ab065ea1f9cdef4b300541b097efb81fd238d212c741940d565457fe"
+    },
+    {
+      "name": "Strata_SH01_0225-0226.zip",
+      "bytes": 6367826,
+      "sha256": "9cacd97ebda2d9a5555d5b5ae5b42c46af2565d79cfdcdcaa876bc8250b871f2"
+    },
+    {
+      "name": "Strata_SH01_0227-0228.zip",
+      "bytes": 6347979,
+      "sha256": "e1efb387122718dcd6283dcef533798d7ea6d502ef6d447f6f3a1c326f23960e"
+    },
+    {
+      "name": "Strata_SH01_0229-0230.zip",
+      "bytes": 6332789,
+      "sha256": "fde43546e706b560111cb5695439210fc6465541f1b5c06adf5f53e7eab95e29"
+    },
+    {
+      "name": "Strata_SH01_0231-0232.zip",
+      "bytes": 6336363,
+      "sha256": "6167744cada7b94ba0a159c57ffcb9299afb601a0a56500a7cff3bf996cdfb3e"
+    },
+    {
+      "name": "Strata_SH01_0233-0234.zip",
+      "bytes": 6311908,
+      "sha256": "c077d2b5cdf508e1515729ea507fd43856c87296f3a5a360dc38bb0700e58490"
+    },
+    {
+      "name": "Strata_SH01_0235-0236.zip",
+      "bytes": 6323301,
+      "sha256": "9ee3a960b6e9418583ff7a5370726ca7925e9d224333b39afffe2d6d7f439d99"
+    },
+    {
+      "name": "Strata_SH01_0237-0238.zip",
+      "bytes": 6313013,
+      "sha256": "cfcf2ff8941c80c1cf29458c5b6ec48d96d5d873e73714618f4ad36218388b58"
+    },
+    {
+      "name": "Strata_SH01_0239-0240.zip",
+      "bytes": 6324256,
+      "sha256": "e98374ac1807ff4fe444d55e5224e96c4fb9c4f9348f9585c71544db66622fdf"
+    },
+    {
+      "name": "Strata_SH02_0001-0002.zip",
+      "bytes": 6447592,
+      "sha256": "f423b0340d30292b5e751b55182e38975f43e8166fedfa05800c41ae90f7ad2b"
+    },
+    {
+      "name": "Strata_SH02_0003-0004.zip",
+      "bytes": 6455436,
+      "sha256": "ab326b40042e482a3fa3a4659eba988d7fea3a9e6efebc559a8b4bee916b628e"
+    },
+    {
+      "name": "Strata_SH02_0005-0006.zip",
+      "bytes": 6459318,
+      "sha256": "0edaf2f583c12bab48ea655f21f56d370e4087f190a6cf79c2a835930088e2a1"
+    },
+    {
+      "name": "Strata_SH02_0007-0008.zip",
+      "bytes": 6459698,
+      "sha256": "112a024dddf645f67b018340da14b44f013571a018a07c715948f91e01a19508"
+    },
+    {
+      "name": "Strata_SH02_0009-0010.zip",
+      "bytes": 6467829,
+      "sha256": "71430080df8f2dc51c1f9f34688024e0f864cbc957c01ad3f0ee28733d7ff1a9"
+    },
+    {
+      "name": "Strata_SH02_0011-0012.zip",
+      "bytes": 6464946,
+      "sha256": "ef884cb9450dbeee79ab9c6c0c5e03b96dc942070d7d6475afd986723a1a3416"
+    },
+    {
+      "name": "Strata_SH02_0013-0014.zip",
+      "bytes": 6455293,
+      "sha256": "d80e7aeb071f73cae113e8bee6afd4f7417045db0e854532085bc87306608787"
+    },
+    {
+      "name": "Strata_SH02_0015-0016.zip",
+      "bytes": 6465508,
+      "sha256": "613ebbb062945f5f8f95e0449b7455a094624eef240e9801f2bf920f9c8bbbfe"
+    },
+    {
+      "name": "Strata_SH02_0017-0018.zip",
+      "bytes": 6466151,
+      "sha256": "c1cd3cc01e989ba24ba3495dd18247f2a50d0c09a3953e281efa1ac2e47f4dcf"
+    },
+    {
+      "name": "Strata_SH02_0019-0020.zip",
+      "bytes": 6500148,
+      "sha256": "422194dc498649086b48d15cafe3b7678f30ea52af4a6435a40ce51331ac8f99"
+    },
+    {
+      "name": "Strata_SH02_0021-0022.zip",
+      "bytes": 6520557,
+      "sha256": "8fb1110dfb632819fdef00af25645bdb1242fae7b5596a07da10319dc2910c46"
+    },
+    {
+      "name": "Strata_SH02_0023-0024.zip",
+      "bytes": 6536385,
+      "sha256": "1a97bc5b304457f68cc35e97a975275dfd7a495a603ade2539d3ac2d878a3915"
+    },
+    {
+      "name": "Strata_SH02_0025-0026.zip",
+      "bytes": 6558104,
+      "sha256": "3be55a494a298ad0f9323dbbfe81cb35f37c5a7d57c775ecc8d2b0535345dc02"
+    },
+    {
+      "name": "Strata_SH02_0027-0028.zip",
+      "bytes": 6578606,
+      "sha256": "4a5992b69ffab9361b436ef4cbddb9678799dcdc0a54e8c40e27225c01c51d81"
+    },
+    {
+      "name": "Strata_SH02_0029-0030.zip",
+      "bytes": 6606222,
+      "sha256": "a0a1e582f53daca555dd300e1d401f7baeb791f1cdae45c0c375c2dd0da9ca70"
+    },
+    {
+      "name": "Strata_SH02_0031-0032.zip",
+      "bytes": 6626390,
+      "sha256": "e9e34b784ffb803f7d8f26a53a58e43771d77ff89055c3ba1d6a0daa0060241f"
+    },
+    {
+      "name": "Strata_SH02_0033-0034.zip",
+      "bytes": 6627844,
+      "sha256": "8cd01008ff751ccf66f68bdbab2d262a3c2f4daff13a44decb627f16a897eb66"
+    },
+    {
+      "name": "Strata_SH02_0035-0036.zip",
+      "bytes": 6631509,
+      "sha256": "3fcae8b73a0c60da83814b5e712a3f63ebba4dbcc368053123c8789e6a61bcd2"
+    },
+    {
+      "name": "Strata_SH02_0037-0038.zip",
+      "bytes": 6651990,
+      "sha256": "a4d7b023a8b86b6f7a04cde4ed140a2b6f010a3fe6076e7c973b4cec51247ba7"
+    },
+    {
+      "name": "Strata_SH02_0039-0040.zip",
+      "bytes": 6641768,
+      "sha256": "19a63496400cb80912f33993803def780d71ec64cd6397519b85dfaf9218c798"
+    },
+    {
+      "name": "Strata_SH02_0041-0042.zip",
+      "bytes": 6657339,
+      "sha256": "2b3170f730f2aa8595c894b13c5e40e5f5d046fa0e045b15f54fa09a7ea545c9"
+    },
+    {
+      "name": "Strata_SH02_0043-0044.zip",
+      "bytes": 6680559,
+      "sha256": "ecac1e218e3c9d3f903b63a0c4f18726c81b3470d4c0cf71f2a1174938a2de50"
+    },
+    {
+      "name": "Strata_SH02_0045-0046.zip",
+      "bytes": 6698282,
+      "sha256": "c6d862d2d99208c73187dd12a4805e424ff01fec449b4b30671d210a537c5969"
+    },
+    {
+      "name": "Strata_SH02_0047-0048.zip",
+      "bytes": 6720298,
+      "sha256": "20b60b97cc55e56f3fdc41a8b4376bb29e63ed9301667c0504cb489af745da2e"
+    },
+    {
+      "name": "Strata_SH02_0049-0050.zip",
+      "bytes": 6728079,
+      "sha256": "3d08480d0f86c4f2ad1b9f7897100112292d64497351739da7e52012755d5821"
+    },
+    {
+      "name": "Strata_SH02_0051-0052.zip",
+      "bytes": 6751985,
+      "sha256": "5787707992ed8d422bd0019ce09a37b5ad4a69528583f1e8be3ccd00f49c575f"
+    },
+    {
+      "name": "Strata_SH02_0053-0054.zip",
+      "bytes": 6758142,
+      "sha256": "5f2428781eefd68c733ecb285f714106abc21bd276be65e3f794f1d9d871dc92"
+    },
+    {
+      "name": "Strata_SH02_0055-0056.zip",
+      "bytes": 6754913,
+      "sha256": "cd8e38472787f3bc312e0f146b833a087ceae81bbfb014fa90952310f8c708f6"
+    },
+    {
+      "name": "Strata_SH02_0057-0058.zip",
+      "bytes": 6795865,
+      "sha256": "f1fa6321c9f00684e0e1a08ecb78faa59d4af1bec383129ba75b3d4936c84c8a"
+    },
+    {
+      "name": "Strata_SH02_0059-0060.zip",
+      "bytes": 6844355,
+      "sha256": "5d418accd350a058554465743a71975f2917cf2f1e081d6e2f0e7ec9f74a32ca"
+    },
+    {
+      "name": "Strata_SH02_0061-0062.zip",
+      "bytes": 6863765,
+      "sha256": "3dfcedb1e56ad2ad0d8e7fea862ab5b84841c19e09baa280a7d3d5805ccf49a5"
+    },
+    {
+      "name": "Strata_SH02_0063-0064.zip",
+      "bytes": 6866861,
+      "sha256": "72aa3de467d6000064b5b188adf251a6a600551179ec86d3ddb139faa05ded61"
+    },
+    {
+      "name": "Strata_SH02_0065-0066.zip",
+      "bytes": 6826412,
+      "sha256": "65411c07158ae96b0735ce22ab7a0d7b91ec4f6a67c33b816973a3fbf7a11da0"
+    },
+    {
+      "name": "Strata_SH02_0067-0068.zip",
+      "bytes": 6839156,
+      "sha256": "cda5cc37abba686eac89fb0f4f0a84e90865855ce97e9449d7a1115808cff7e5"
+    },
+    {
+      "name": "Strata_SH02_0069-0070.zip",
+      "bytes": 6843185,
+      "sha256": "d9b45ac4bfc13d0f363b2ebe9bed79bf66b3ac4cbb5c05da50adf0a86e231dea"
+    },
+    {
+      "name": "Strata_SH02_0071-0072.zip",
+      "bytes": 6844733,
+      "sha256": "78dcefc2cabd48568c7c719203b6afb6c3588ea8aa15f65834cea0264e1957f6"
+    },
+    {
+      "name": "Strata_SH02_0073-0074.zip",
+      "bytes": 6855328,
+      "sha256": "223647aeb3f8eec4c844255b76a9c425180ea6485880941305b2bb547c030ba8"
+    },
+    {
+      "name": "Strata_SH02_0075-0076.zip",
+      "bytes": 6833817,
+      "sha256": "7232d42d46dc8ba4613cb165beccb89c12a1ff67b3cb98b7f599a53af6f9059d"
+    },
+    {
+      "name": "Strata_SH02_0077-0078.zip",
+      "bytes": 6867025,
+      "sha256": "508963d5dac3d6a3ca30837bc1f83e86b16a81d7662ee1932b05e933f881d240"
+    },
+    {
+      "name": "Strata_SH02_0079-0080.zip",
+      "bytes": 6875164,
+      "sha256": "a2b83458d1a3dfd064e0f95b6f7e17e5ec09cd5f73c6ce754c9b2e8980387e57"
+    },
+    {
+      "name": "Strata_SH02_0081-0082.zip",
+      "bytes": 6856142,
+      "sha256": "de3f39cdbe5c8344785de2da39a7a341cf8f0c01dfff91f533b5c85e0ad36a36"
+    },
+    {
+      "name": "Strata_SH02_0083-0084.zip",
+      "bytes": 6863370,
+      "sha256": "727e847148505d172b1c91d1f2255687f0badfc9a987f96da61c05c4e5e33b78"
+    },
+    {
+      "name": "Strata_SH02_0085-0086.zip",
+      "bytes": 6856897,
+      "sha256": "7b2d20e74fff2603c7c6b2972745ec2bc57d88d85e82011e2fb405716c4bdae8"
+    },
+    {
+      "name": "Strata_SH02_0087-0088.zip",
+      "bytes": 6861229,
+      "sha256": "6baa45984d3c261756102f9f522cc978b902a266bd18e9b41daa4603e48fd86e"
+    },
+    {
+      "name": "Strata_SH02_0089-0090.zip",
+      "bytes": 6868910,
+      "sha256": "3b86a7a323e97b2c3f402168a09cbccd7ef19da50e51b92adc04e2e283685e6c"
+    },
+    {
+      "name": "Strata_SH02_0091-0092.zip",
+      "bytes": 6793123,
+      "sha256": "6c5973518f402a905e59c8aedf89f27050c3a412d4fcdfeb6e83ffad594ac224"
+    },
+    {
+      "name": "Strata_SH02_0093-0094.zip",
+      "bytes": 6687985,
+      "sha256": "2f4e0cf797314d6e9e64b1b99cc6c9a43c7a804c61933cf958aa2414e3a1cc7c"
+    },
+    {
+      "name": "Strata_SH02_0095-0096.zip",
+      "bytes": 6572691,
+      "sha256": "cddb7e777a4554ca5b80ffc7ada0a59ce3beec775254aa2af70d523618bedb50"
+    },
+    {
+      "name": "Strata_SH02_0097-0098.zip",
+      "bytes": 6562146,
+      "sha256": "3d1a64f11779146b1cd617f4a7a1c45fad527e498ba369a609f0f9d7657b5a91"
+    },
+    {
+      "name": "Strata_SH02_0099-0100.zip",
+      "bytes": 6476297,
+      "sha256": "90100311162d652b6af7ab39a5566204dbb4afc8b24a69006d818f3a295067c4"
+    },
+    {
+      "name": "Strata_SH02_0101-0102.zip",
+      "bytes": 6438853,
+      "sha256": "c187e86893bac43ea10964977f8edf0c28a8c4d85391da5f2cc2c2ff69b90484"
+    },
+    {
+      "name": "Strata_SH02_0103-0104.zip",
+      "bytes": 6406360,
+      "sha256": "d3db0f78f606e31cbf5d4ea50db862f306bded27d454198eada17942a3c481f4"
+    },
+    {
+      "name": "Strata_SH02_0105-0106.zip",
+      "bytes": 6395650,
+      "sha256": "a0f63429a361ea87bd59ecf7a1f83bc239b8f369904d0fc5a66d6ab760aef00d"
+    },
+    {
+      "name": "Strata_SH02_0107-0108.zip",
+      "bytes": 6375972,
+      "sha256": "a60dc608d8d7ee3a0b318053b2a8f0ad680676d5e117efc756fb1c0f0ea1271a"
+    },
+    {
+      "name": "Strata_SH02_0109-0110.zip",
+      "bytes": 6488536,
+      "sha256": "db2a6b24d96258fec3c35f10edb0c07f163180bcadc14a05fa51b5588558eb4e"
+    },
+    {
+      "name": "Strata_SH02_0111-0112.zip",
+      "bytes": 6603104,
+      "sha256": "88172e12213184d29a5547a89f59ef76a902f8726a27ec9b84ba284fa4c0bd32"
+    },
+    {
+      "name": "Strata_SH02_0113-0114.zip",
+      "bytes": 6652339,
+      "sha256": "8b8deb01109f0ca011cca0614626e52d64fa054a5aa3a4056896399d703a98f5"
+    },
+    {
+      "name": "Strata_SH02_0115-0116.zip",
+      "bytes": 6723592,
+      "sha256": "94e67f91250c7b989ca0c437023750edc59acd0df4ccb5ee5ce6d9462b1182b1"
+    },
+    {
+      "name": "Strata_SH02_0117-0118.zip",
+      "bytes": 6831706,
+      "sha256": "6197237fdd387bb066e3bdb3008cc64eb86f93a47ee4706b23700a09c0ba40b8"
+    },
+    {
+      "name": "Strata_SH02_0119-0120.zip",
+      "bytes": 6891879,
+      "sha256": "6598aa317aa62ab6f6915f86aa206921b1e578ab899ba7cd8c79e8ab1b052254"
+    },
+    {
+      "name": "Strata_SH02_0121-0122.zip",
+      "bytes": 7021072,
+      "sha256": "f92a3ef0a9a3d81a40b6ddb8f23a0f2fd39f0044006567693b4a49596a8fbdc2"
+    },
+    {
+      "name": "Strata_SH02_0123-0124.zip",
+      "bytes": 7188815,
+      "sha256": "0a8cb32836bec716aab2eadd4c729dac969eb6dcd39d87a99bf769a5537f9c87"
+    },
+    {
+      "name": "Strata_SH02_0125-0126.zip",
+      "bytes": 7205938,
+      "sha256": "e001870fadbb1d9de4d8c64af4d48107f1a317c06c3b90cf7ffb68ccddf56f1a"
+    },
+    {
+      "name": "Strata_SH02_0127-0128.zip",
+      "bytes": 7222706,
+      "sha256": "58ff5b9b2ee75140c8616b354c24fde57ee50303837475358198134873ffe32a"
+    },
+    {
+      "name": "Strata_SH02_0129-0130.zip",
+      "bytes": 7236111,
+      "sha256": "2aaccfdd1d8ce601910745615fc916910e1a53af50a390842a6b3a1cb0a34b2b"
+    },
+    {
+      "name": "Strata_SH02_0131-0132.zip",
+      "bytes": 7228520,
+      "sha256": "3c071b5c33bce0ecde0deaeb2893bdf375908e1638ea4c0bf6a00b6d58d68128"
+    },
+    {
+      "name": "Strata_SH02_0133-0134.zip",
+      "bytes": 7237023,
+      "sha256": "2cbe34ea74e9889c663162aaa30e058da213bc3891627b629b60feccc1f7ffe7"
+    },
+    {
+      "name": "Strata_SH02_0135-0136.zip",
+      "bytes": 7223700,
+      "sha256": "58a05596c7861aafeee355b9f05c5bb24f12e331e99bc2602850d35e3df9fc75"
+    },
+    {
+      "name": "Strata_SH02_0137-0138.zip",
+      "bytes": 7171743,
+      "sha256": "5825d41db7917dd2be77e4ef3a4c401459d65640c68bd820ffd79f09b29f8dec"
+    },
+    {
+      "name": "Strata_SH02_0139-0140.zip",
+      "bytes": 7140278,
+      "sha256": "97638bbda08e62460ea330826f3833685f1e052de84b39ce7345937ac5f9a1ab"
+    },
+    {
+      "name": "Strata_SH02_0141-0142.zip",
+      "bytes": 7112519,
+      "sha256": "a27411fc4639068e03209e9a3751a3c8f7deb817c09483cc82ce2f0520ecfbee"
+    },
+    {
+      "name": "Strata_SH02_0143-0144.zip",
+      "bytes": 7059853,
+      "sha256": "87b9b37d47d7e26bbdc0ebdf749aee07e979f8627f11e2b545bc4e1438834225"
+    },
+    {
+      "name": "Strata_SH02_0145-0146.zip",
+      "bytes": 7050591,
+      "sha256": "8364ea142a1a4476bbbac921a2d5378bcdc79b371f1e09569ceeb0b6b545952b"
+    },
+    {
+      "name": "Strata_SH02_0147-0148.zip",
+      "bytes": 7122232,
+      "sha256": "4b7a8273cec3a332625e2a363847379d13c7bc346da9328cc9c9486554434c39"
+    },
+    {
+      "name": "Strata_SH02_0149-0150.zip",
+      "bytes": 7165704,
+      "sha256": "58a5b3c1c3ebd3443042f1e2c4c2d83d06de39c3684061ef4221f00c5aa39a38"
+    },
+    {
+      "name": "Strata_SH02_0151-0152.zip",
+      "bytes": 7224272,
+      "sha256": "9f5f31e6c3735bb3fb8a430ecc1f1c9a3202d2c1a6b78f3cc64bb99e677635b2"
+    },
+    {
+      "name": "Strata_SH02_0153-0154.zip",
+      "bytes": 7241543,
+      "sha256": "00f7427ceeea5e2b33925c603e5daae227b2d28fcc032b662ab7bbca16ac8659"
+    },
+    {
+      "name": "Strata_SH02_0155-0156.zip",
+      "bytes": 7312505,
+      "sha256": "12b592a4dbfc53e5deabb5fd66aac9f12e9b71f7dd529e00d13063c011c222ef"
+    },
+    {
+      "name": "Strata_SH02_0157-0158.zip",
+      "bytes": 7368601,
+      "sha256": "9e2372aa124a94fa6013f58405003132e8a55beac08729e4386fee95b307fbe7"
+    },
+    {
+      "name": "Strata_SH02_0159-0160.zip",
+      "bytes": 7422534,
+      "sha256": "24097c0a0196e06d61e6ef8016521c9012472815308a91321325f49676c21312"
+    },
+    {
+      "name": "Strata_SH02_0161-0162.zip",
+      "bytes": 7428791,
+      "sha256": "87382672c87ed7e0fdf6ce2095526c3633709100229e0aac470fa75e5d6cf33c"
+    },
+    {
+      "name": "Strata_SH02_0163-0164.zip",
+      "bytes": 7527814,
+      "sha256": "1221f3e40c9b553aab336126fd3384a21fbc1c6a1e512251e8a5a5655760dde9"
+    },
+    {
+      "name": "Strata_SH02_0165-0166.zip",
+      "bytes": 7579022,
+      "sha256": "463dab212e2dae75298287fee56cb636b4f02ea4a7ddc58bb8cff06f2bdc57b0"
+    },
+    {
+      "name": "Strata_SH02_0167-0168.zip",
+      "bytes": 7635981,
+      "sha256": "dcb052ec68c6418c62f044d81cde7ad86a0c6cbaeadb59f38a81e233aca78b54"
+    },
+    {
+      "name": "Strata_SH02_0169-0170.zip",
+      "bytes": 7621366,
+      "sha256": "bbe9770cf55aff7d05e55cb1669808dd2198bde22e8a7cf741886f22d2e8cb78"
+    },
+    {
+      "name": "Strata_SH02_0171-0172.zip",
+      "bytes": 7573047,
+      "sha256": "cab08a1f34f9011582d20258fa98ea1a2008004ce405581d3a4233fcc1564c0a"
+    },
+    {
+      "name": "Strata_SH02_0173-0174.zip",
+      "bytes": 7555493,
+      "sha256": "c5e6c696c101da49e31207f42fe5504501946721a6df441ca270d5a14f101f81"
+    },
+    {
+      "name": "Strata_SH02_0175-0176.zip",
+      "bytes": 7598058,
+      "sha256": "70268bbf7fd4b7bfa39af528f2a6408ea730f119e5b31c53ffe2911c62e163e6"
+    },
+    {
+      "name": "Strata_SH02_0177-0178.zip",
+      "bytes": 7524277,
+      "sha256": "f4e075942af54cf0b16d1130baedfe5eb2f0108f72a9c9e82551600084d05e73"
+    },
+    {
+      "name": "Strata_SH02_0179-0180.zip",
+      "bytes": 7510376,
+      "sha256": "d95128dfb33b98b233ce0d969ecaa907d10ab2aa1cdc192e7ffe1b4a91cdefe0"
+    },
+    {
+      "name": "Strata_SH02_0181-0182.zip",
+      "bytes": 7481783,
+      "sha256": "990ec9cdd82af77b05da0b7de8d52565233e79f8bf02e4c9e215985abb817a97"
+    },
+    {
+      "name": "Strata_SH02_0183-0184.zip",
+      "bytes": 7429168,
+      "sha256": "5ff736b299dd8a79dbd1b2f8470f8f26564fd8e27da381a629f0af1a88612da2"
+    },
+    {
+      "name": "Strata_SH02_0185-0186.zip",
+      "bytes": 7440649,
+      "sha256": "1610e3782bec7644fc3f9b9f823224cc2913e5a290a30735d2a62f20b22b12da"
+    },
+    {
+      "name": "Strata_SH02_0187-0188.zip",
+      "bytes": 7484722,
+      "sha256": "128783ddf0e48e1d41e7f7aeb3a37cd891efbd75f91a4bb6aad9026c3756e7f8"
+    },
+    {
+      "name": "Strata_SH02_0189-0190.zip",
+      "bytes": 7504200,
+      "sha256": "4147ceebebe7dffa89db91df43c84d5f7d79f18a4b3ec3cb284957641f2bb80d"
+    },
+    {
+      "name": "Strata_SH02_0191-0192.zip",
+      "bytes": 7485465,
+      "sha256": "5c6baf815878d54df6d83ad09a6d374b16275018961aa2aab5f29440555e64f2"
+    },
+    {
+      "name": "Strata_SH02_0193-0194.zip",
+      "bytes": 7565573,
+      "sha256": "f5580817a447c40dbe9b7dd58976dc054e986533603ffcf36b3b64070d66f5b3"
+    },
+    {
+      "name": "Strata_SH02_0195-0196.zip",
+      "bytes": 7619838,
+      "sha256": "bde2c2e14e306ef7a1e6f8183ed8ab18ae98661eb5f0a7fa06cf48eca38358e2"
+    },
+    {
+      "name": "Strata_SH02_0197-0198.zip",
+      "bytes": 7582342,
+      "sha256": "a47254086e08f5cbe08f025f12d6267db5403c7b34a170b826f131fc769d9c02"
+    },
+    {
+      "name": "Strata_SH02_0199-0200.zip",
+      "bytes": 7550251,
+      "sha256": "b78d1e3ac70f1d6e3e069be581f1e7a0129d43eaee48075e57a52660c7eaa0d1"
+    },
+    {
+      "name": "Strata_SH02_0201-0202.zip",
+      "bytes": 7600213,
+      "sha256": "3aa63ea1f304e1c51a5580ce34b6d314c11e28b29fc68ddedf9b8a2d178f8ee3"
+    },
+    {
+      "name": "Strata_SH02_0203-0204.zip",
+      "bytes": 7598556,
+      "sha256": "aa386ef7ffcadc21aaa4251d28098861cfe08e3646f843196bd2dc2ed0ecabae"
+    },
+    {
+      "name": "Strata_SH02_0205-0206.zip",
+      "bytes": 7709101,
+      "sha256": "82364a545398459ef24755e56b766a5ba967ff2553f6fe3bd13d38cbbfe72072"
+    },
+    {
+      "name": "Strata_SH02_0207-0208.zip",
+      "bytes": 7647582,
+      "sha256": "002f9b691074be7b6a769826407f169dd1ea9759d1ecd839e920045d6e16a96b"
+    },
+    {
+      "name": "Strata_SH02_0209-0210.zip",
+      "bytes": 7655956,
+      "sha256": "479a685c34970de1292be0edcbc1b783a92dce80c1c3e9eb75e11887db4a0864"
+    },
+    {
+      "name": "Strata_SH02_0211-0212.zip",
+      "bytes": 7638671,
+      "sha256": "aaaf2ac44c8dbe44070cbb509009a246dfa2389b24565ba318ce76d4f182f377"
+    },
+    {
+      "name": "Strata_SH02_0213-0214.zip",
+      "bytes": 7642679,
+      "sha256": "225937a3d0327baff5f6b501da9fe9fcc67ad6134c46ce5828ae499a01325dad"
+    },
+    {
+      "name": "Strata_SH02_0215-0216.zip",
+      "bytes": 7632542,
+      "sha256": "561334d08bc4211ebd464f6295b9060b1edfe9cf8fd6ad9244118fe63b89c06a"
+    },
+    {
+      "name": "Strata_SH02_0217-0218.zip",
+      "bytes": 7657965,
+      "sha256": "8f7d3d8cfe92eb65755887d3ad59b54114e11e077ab36d8e88df586f1e54a82f"
+    },
+    {
+      "name": "Strata_SH02_0219-0220.zip",
+      "bytes": 7663142,
+      "sha256": "d4b8dd1ec4d7ff7dcc4e97f89268092abed47f4396063d480d705dcf8858f8e9"
+    },
+    {
+      "name": "Strata_SH02_0221-0222.zip",
+      "bytes": 7638984,
+      "sha256": "acd9ed071b3957cede8c04e359d028e055686230b58d7aa4af8f51250dff59db"
+    },
+    {
+      "name": "Strata_SH02_0223-0224.zip",
+      "bytes": 7662727,
+      "sha256": "531ba0f88dd90af8dda2eceb226eb986396b115330319fd237161796336a9424"
+    },
+    {
+      "name": "Strata_SH02_0225-0226.zip",
+      "bytes": 7699065,
+      "sha256": "7d88640f3d5ebb0ab7ba7d8af4e2b45d478020385368f76c89e6aa240a47bc7f"
+    },
+    {
+      "name": "Strata_SH02_0227-0228.zip",
+      "bytes": 7677925,
+      "sha256": "b7be3ee71bf926152fc4c1f9552f2909413c0f877c57531c23706e7bcd62892c"
+    },
+    {
+      "name": "Strata_SH02_0229-0230.zip",
+      "bytes": 7685670,
+      "sha256": "3798589beeb003ce303f75b0c4b42f4cf8c4d722e59b8a7657e465952171f4e6"
+    },
+    {
+      "name": "Strata_SH02_0231-0232.zip",
+      "bytes": 7669042,
+      "sha256": "3da6571d9c2e0e05015ada1952503b728a74264a5b06bf74003215be626ada8e"
+    },
+    {
+      "name": "Strata_SH02_0233-0234.zip",
+      "bytes": 7665991,
+      "sha256": "dafdff9a3b53e615da941058948cf0059e93369c3c4476a8028d83a517f16de3"
+    },
+    {
+      "name": "Strata_SH02_0235-0236.zip",
+      "bytes": 7656991,
+      "sha256": "03f194b76c9a8cafa487f9d08f8fa972cd730920b95f525afd33ea94256bffe3"
+    },
+    {
+      "name": "Strata_SH02_0237-0238.zip",
+      "bytes": 7706302,
+      "sha256": "4a175cfd6f4426e005f6f047e69a929eb6ad8216ec39216c0e89a8b4ef63c027"
+    },
+    {
+      "name": "Strata_SH02_0239-0240.zip",
+      "bytes": 7685928,
+      "sha256": "7acf662392eeb503009fdf2694eda2ff3598326cbb5843160fc0de29bba92432"
+    },
+    {
+      "name": "Strata_SH03_0001-0002.zip",
+      "bytes": 7452806,
+      "sha256": "76fea3768c87fcfacdf8861c5b3c65f8614ae098233420753e3e3eaed78efe1a"
+    },
+    {
+      "name": "Strata_SH03_0003-0004.zip",
+      "bytes": 7455455,
+      "sha256": "bac5bcf163c7070811a7f57ae18878a6c45cee34504862f13e05953a0c059c0b"
+    },
+    {
+      "name": "Strata_SH03_0005-0006.zip",
+      "bytes": 7471319,
+      "sha256": "60cd0dd34db408f3210829a3aca63f61f12b2a7e172c6727665e45f4e7f589dc"
+    },
+    {
+      "name": "Strata_SH03_0007-0008.zip",
+      "bytes": 7455365,
+      "sha256": "088bda0185acc105f9784bd96c9ed40c8de7f66b01c53f832e4cb623b728abbf"
+    },
+    {
+      "name": "Strata_SH03_0009-0010.zip",
+      "bytes": 7511974,
+      "sha256": "23a6edb6cefc4a650a9a612c01beb7bd331bb9d88a7ee614ecadbda4e2a7a536"
+    },
+    {
+      "name": "Strata_SH03_0011-0012.zip",
+      "bytes": 7458421,
+      "sha256": "e0250b1c561a4d613cb1c19f41428f1f9783db40a526dfb2f50460c8052db297"
+    },
+    {
+      "name": "Strata_SH03_0013-0014.zip",
+      "bytes": 7454941,
+      "sha256": "44aa4e134a948d728d541489574820a9bf57f573bfa2dbdc739d69aa023781d8"
+    },
+    {
+      "name": "Strata_SH03_0015-0016.zip",
+      "bytes": 7474916,
+      "sha256": "f0ce17e7d66a129dc2c7518bd82d762e4d364756e599895318d650eb169e5a29"
+    },
+    {
+      "name": "Strata_SH03_0017-0018.zip",
+      "bytes": 7449056,
+      "sha256": "3664ea06faed21d3e48e5316b2871702eb39066f66df03c0cc33a3ae495e1db5"
+    },
+    {
+      "name": "Strata_SH03_0019-0020.zip",
+      "bytes": 7482444,
+      "sha256": "7daccf960425805b7038d4a1ffc691f0ca6f928711232c35bc0952d0ee816c7f"
+    },
+    {
+      "name": "Strata_SH03_0021-0022.zip",
+      "bytes": 7503740,
+      "sha256": "6b7296810802146da7c8e065807ba098251bccb40911344654df65a1ba3f0ca0"
+    },
+    {
+      "name": "Strata_SH03_0023-0024.zip",
+      "bytes": 7465721,
+      "sha256": "53c7936f916be5908d5d83d6139a905099cfdc6d660eaeea2661924e69ac05c7"
+    },
+    {
+      "name": "Strata_SH03_0025-0026.zip",
+      "bytes": 7455629,
+      "sha256": "f8622bc23091059988c4b261270885a3933945abbe702319c84e8834da78a8b7"
+    },
+    {
+      "name": "Strata_SH03_0027-0028.zip",
+      "bytes": 7441644,
+      "sha256": "0b37c74ee564556e3fac59caa9cbd1bff10d8bd5e4109406d0edefbbbb28fe2e"
+    },
+    {
+      "name": "Strata_SH03_0029-0030.zip",
+      "bytes": 7418984,
+      "sha256": "40991a68195f8092c6f775edb1913b6b533b0f9fdee6ed52a4b1c1d9a5905439"
+    },
+    {
+      "name": "Strata_SH03_0031-0032.zip",
+      "bytes": 7411474,
+      "sha256": "2095513b9a210d6e3c311aead439a2701deaf3f5bfa703275c1efda1262dd877"
+    },
+    {
+      "name": "Strata_SH03_0033-0034.zip",
+      "bytes": 7434623,
+      "sha256": "85df6e411cbb970abae07d1f000837e01fde48cd5ef482e4dac4c287c5e8d4d3"
+    },
+    {
+      "name": "Strata_SH03_0035-0036.zip",
+      "bytes": 7550382,
+      "sha256": "86c4d045bad22b4d7d270ab3fedbf16a40a85cbb4caafa237fefbc80edd7ceb0"
+    },
+    {
+      "name": "Strata_SH03_0037-0038.zip",
+      "bytes": 7519879,
+      "sha256": "81d9b6e78c84f0d524bc5f6b54291f4044bd3c42f9d5f46ce55ff3b2b9002089"
+    },
+    {
+      "name": "Strata_SH03_0039-0040.zip",
+      "bytes": 7557171,
+      "sha256": "6795dc813776e67d46f1c21025b74d6913e2cd14b8e8ebc07c3d2bd96f286bed"
+    },
+    {
+      "name": "Strata_SH03_0041-0042.zip",
+      "bytes": 7577512,
+      "sha256": "178022716a891312cbcbf221d7f17d41b6aada8dfd82c33045a25795cf1f154a"
+    },
+    {
+      "name": "Strata_SH03_0043-0044.zip",
+      "bytes": 7579089,
+      "sha256": "a1ab6fd866c376468a37674cd3ddcc4fa7e0d9f4f0ff27a4b8b9e7b4e6078b7c"
+    },
+    {
+      "name": "Strata_SH03_0045-0046.zip",
+      "bytes": 7597400,
+      "sha256": "802ebb6edc706686511c64d4e8df29f44df09c3b76b2113e8cd3a490c80d6b89"
+    },
+    {
+      "name": "Strata_SH03_0047-0048.zip",
+      "bytes": 7552324,
+      "sha256": "5418494e1b61cb83ee926463f5bbedfafa2605d7f0cd66805fec2fad4a4817bc"
+    },
+    {
+      "name": "Strata_SH03_0049-0050.zip",
+      "bytes": 7566650,
+      "sha256": "84690684c9388ec0183e00b0a1796122fa6606fb3f23f0c9b5e73721bb334901"
+    },
+    {
+      "name": "Strata_SH03_0051-0052.zip",
+      "bytes": 7551382,
+      "sha256": "5c5ebd7e54ea89aea55b74e44bd37cdd31215830cd06e5dfff590e18b231c908"
+    },
+    {
+      "name": "Strata_SH03_0053-0054.zip",
+      "bytes": 7576723,
+      "sha256": "ca8063a5e39c2d092ea5123ed7ae6aaab351dda77e4fcea22e86b7b92ad0e84a"
+    },
+    {
+      "name": "Strata_SH03_0055-0056.zip",
+      "bytes": 7468325,
+      "sha256": "8dc17cd43f83eb0c5687e34ce5d16be51bdc3bd06e0ac3e08628823e36219e66"
+    },
+    {
+      "name": "Strata_SH03_0057-0058.zip",
+      "bytes": 7463547,
+      "sha256": "a57e0d0b982b2325a60dfde98adf4a90f26d5bdaf481a37c191bc0faec05d553"
+    },
+    {
+      "name": "Strata_SH03_0059-0060.zip",
+      "bytes": 7425626,
+      "sha256": "0022d10b3aa9e1a31486c71a34c0252eebd45d9e73cd449e882e4843130dc6e0"
+    },
+    {
+      "name": "Strata_SH03_0061-0062.zip",
+      "bytes": 7372642,
+      "sha256": "05c7c80659b0e2318296eabf2163c844dc0b6f8396a97e92e36c6211cb70480b"
+    },
+    {
+      "name": "Strata_SH03_0063-0064.zip",
+      "bytes": 7329513,
+      "sha256": "b48712cf414b3b3dad8cd0295671ab725ccbff08ea4f05fc6e56b0c0ddad6b7b"
+    },
+    {
+      "name": "Strata_SH03_0065-0066.zip",
+      "bytes": 7297233,
+      "sha256": "1a21015ad0165b10530943922136dcf68648d7b9bdac941acdb92803cd3a533d"
+    },
+    {
+      "name": "Strata_SH03_0067-0068.zip",
+      "bytes": 7237389,
+      "sha256": "c9023d35d0a346142977b7a452aa0c2f07cb4feb90b8d518c07db51a1abe7bb4"
+    },
+    {
+      "name": "Strata_SH03_0069-0070.zip",
+      "bytes": 7147910,
+      "sha256": "de2aaf858b2e97d2fe8ac1636aa53d0380d0becc9770382e4773948ec429b752"
+    },
+    {
+      "name": "Strata_SH03_0071-0072.zip",
+      "bytes": 7123077,
+      "sha256": "56d357586cf241237fd6e66210b52f80069f4b15e7cd163ba33c9c8718046c03"
+    },
+    {
+      "name": "Strata_SH03_0073-0074.zip",
+      "bytes": 7083843,
+      "sha256": "bace2c4475e4f39fbab061140975c8066b26da25550a0810eecb0ca10019c737"
+    },
+    {
+      "name": "Strata_SH03_0075-0076.zip",
+      "bytes": 7069460,
+      "sha256": "bf58f7132c857d0caf181bc4373398ae76827fa73eafdbdbb8781c42df35eb79"
+    },
+    {
+      "name": "Strata_SH03_0077-0078.zip",
+      "bytes": 7070384,
+      "sha256": "9ad9a44ae60d87dcee9bd7ddd31a6b79ae93d56d566fbcf07a881d952760ac87"
+    },
+    {
+      "name": "Strata_SH03_0079-0080.zip",
+      "bytes": 7047556,
+      "sha256": "7f30acf01f417d997ad704c951fee08f5c7453fc3a47b05181df0c675fe73793"
+    },
+    {
+      "name": "Strata_SH03_0081-0082.zip",
+      "bytes": 6987613,
+      "sha256": "d4f24c0173c8287b1afe23ce2379d218a134d0d1f20b56649484ac18bd5b15e7"
+    },
+    {
+      "name": "Strata_SH03_0083-0084.zip",
+      "bytes": 7011151,
+      "sha256": "f2d2983cd81ec181598686c56047fccbdabffc0cdc2d37b18857eec2a03cf672"
+    },
+    {
+      "name": "Strata_SH03_0085-0086.zip",
+      "bytes": 6946810,
+      "sha256": "1a56ec4911df58683a507df19055bd38b7de108267dc1609e0ea9759e77439d1"
+    },
+    {
+      "name": "Strata_SH03_0087-0088.zip",
+      "bytes": 6915632,
+      "sha256": "2ee77d81fb9dfdac64977f79454e0eca06178a80ee544b33c2e80ad5843429d9"
+    },
+    {
+      "name": "Strata_SH03_0089-0090.zip",
+      "bytes": 6938503,
+      "sha256": "26a39790e5c0ea65d1f5605981603c1359dbb49151a7c7564530743c31ae6b97"
+    },
+    {
+      "name": "Strata_SH03_0091-0092.zip",
+      "bytes": 6998580,
+      "sha256": "8474909a719b00b138d20ca50fea3271051ab46e457f983b16522ae4b5e788e6"
+    },
+    {
+      "name": "Strata_SH03_0093-0094.zip",
+      "bytes": 7016253,
+      "sha256": "7c062f34e96f01d0d9cef2ad8fdf6eff17f6d2b93a7675116bb6c5a08a7185a6"
+    },
+    {
+      "name": "Strata_SH03_0095-0096.zip",
+      "bytes": 7013901,
+      "sha256": "f8c9c8527fac6c4cdf7527271363d985aaa9d6a702cc04b63c518e047d803b76"
+    },
+    {
+      "name": "Strata_SH03_0097-0098.zip",
+      "bytes": 7009407,
+      "sha256": "81410b02ec929656d81c7e10ed34ba0a83fb1c7920ed02db6aa7e8684fa986ca"
+    },
+    {
+      "name": "Strata_SH03_0099-0100.zip",
+      "bytes": 7037044,
+      "sha256": "49075c07ec2ffd3d0ee17e8294d7748a1ac91a0c79d372b920779a13e712b6b2"
+    },
+    {
+      "name": "Strata_SH03_0101-0102.zip",
+      "bytes": 6966300,
+      "sha256": "d4d7ffa1500d93de4b38031567ec84f9408f796474f737f667b184f3feb79e1d"
+    },
+    {
+      "name": "Strata_SH03_0103-0104.zip",
+      "bytes": 6945188,
+      "sha256": "c280e2aa7af8d34027ca3dc2cc876013035d5ecea58a12458037dd9c84bc8abc"
+    },
+    {
+      "name": "Strata_SH03_0105-0106.zip",
+      "bytes": 6921865,
+      "sha256": "6351f78dbcd776303c98ea8708db84ed8684087a46c7a2e567106451febf0d92"
+    },
+    {
+      "name": "Strata_SH03_0107-0108.zip",
+      "bytes": 6911281,
+      "sha256": "9adb34d7f78e24d21676e7e5081f73d8594b015735fc7acccd96162d9dcc8f64"
+    },
+    {
+      "name": "Strata_SH03_0109-0110.zip",
+      "bytes": 6923352,
+      "sha256": "a2562c6b8f4194cb23f5ce7fcd576f3c1506765dde2cb1ec7a92331a686ddef7"
+    },
+    {
+      "name": "Strata_SH03_0111-0112.zip",
+      "bytes": 6912119,
+      "sha256": "378362b98417ca844d098a70bdde2e871586805f68edd7be74a0d64f8179bb22"
+    },
+    {
+      "name": "Strata_SH03_0113-0114.zip",
+      "bytes": 6927534,
+      "sha256": "ce5066a21f55b2ab1123e48ee450a3d33c55a1f19c9ff35c18dcc78057c3a387"
+    },
+    {
+      "name": "Strata_SH03_0115-0116.zip",
+      "bytes": 6963479,
+      "sha256": "371af0402d3212f5cd0dda224a0b3f4d39355eb5266d6d882fa097eab922d22b"
+    },
+    {
+      "name": "Strata_SH03_0117-0118.zip",
+      "bytes": 6984521,
+      "sha256": "01a3d89937a83392b482f94094e15fc5d13ae77a8b8a7d6234794628cf591e3d"
+    },
+    {
+      "name": "Strata_SH03_0119-0120.zip",
+      "bytes": 6984253,
+      "sha256": "5dc7f38a25b7e77847343d379acc2f723b8ce9ccedf85fb4319a9f08c0010ae6"
+    },
+    {
+      "name": "Strata_SH03_0121-0122.zip",
+      "bytes": 6931782,
+      "sha256": "9172c7e3f30274a34ad26c207d768e4a577f28e418eff9566035de88f8198022"
+    },
+    {
+      "name": "Strata_SH03_0123-0124.zip",
+      "bytes": 6959358,
+      "sha256": "bc717c001a775da5e0201c81107fd6d9031a210ac3bdf1ae56a60cd3f13e56a6"
+    },
+    {
+      "name": "Strata_SH03_0125-0126.zip",
+      "bytes": 6937616,
+      "sha256": "893f631699d82722fea02cafc65a64eb24f27ba8fff19e7b337cf08aa8635855"
+    },
+    {
+      "name": "Strata_SH03_0127-0128.zip",
+      "bytes": 6990267,
+      "sha256": "71dac1cb4001a2ff9ecdfa5132d0eb0cb8bb42723ff252e0a6bd4a09c3afd847"
+    },
+    {
+      "name": "Strata_SH03_0129-0130.zip",
+      "bytes": 7009238,
+      "sha256": "7e9c4691e0a820b42a7710c20bbb10230d8ba9859fb3b7537d09807ecc92fb54"
+    },
+    {
+      "name": "Strata_SH03_0131-0132.zip",
+      "bytes": 7006398,
+      "sha256": "b79acc5183307a8ad88261f04cb26b4a5c375c3fc3da47badd26083d6e67dc9b"
+    },
+    {
+      "name": "Strata_SH03_0133-0134.zip",
+      "bytes": 7056442,
+      "sha256": "ae6a784a435ce8fbabf0ea90fafddeea64b7d0ef60c21ed68cd5e65a3b7a93e4"
+    },
+    {
+      "name": "Strata_SH03_0135-0136.zip",
+      "bytes": 7083049,
+      "sha256": "4c7f1fb228d359344fead55830eedcdcbce5489be41b64e58fe01016d1b785e2"
+    },
+    {
+      "name": "Strata_SH03_0137-0138.zip",
+      "bytes": 7147874,
+      "sha256": "06d8b2c65aef254493e9b40749a156c9e5b8aa424984a06596b701bc57276356"
+    },
+    {
+      "name": "Strata_SH03_0139-0140.zip",
+      "bytes": 7176599,
+      "sha256": "326fb2fb461f59eaef78d03047a1bb9b2986c19b9e48b5f4a25b3b9a8bebe3c7"
+    },
+    {
+      "name": "Strata_SH03_0141-0142.zip",
+      "bytes": 7166955,
+      "sha256": "936c939e32e39754c17ad5396ca71224b4c8e6549db1e2c2ebe06ebb51d0a1f1"
+    },
+    {
+      "name": "Strata_SH03_0143-0144.zip",
+      "bytes": 7137198,
+      "sha256": "30a2a196fdd6377b6ad1246282564902a2d876d82d94f1024700fe587b740cd6"
+    },
+    {
+      "name": "Strata_SH03_0145-0146.zip",
+      "bytes": 7155544,
+      "sha256": "b62267f486bcc22432abad01a8f160f479645f7b5908b8f9e2889f7116d805ef"
+    },
+    {
+      "name": "Strata_SH03_0147-0148.zip",
+      "bytes": 7166546,
+      "sha256": "bd37a6eb635cbd8fa09f795529139e004ea0094728d4cab2d9d291d5ddb8e033"
+    },
+    {
+      "name": "Strata_SH03_0149-0150.zip",
+      "bytes": 7219170,
+      "sha256": "72a10723550c6d61a59eb11ecb3c99f5930f6a64d966d4001372015d955a0384"
+    },
+    {
+      "name": "Strata_SH03_0151-0152.zip",
+      "bytes": 7252669,
+      "sha256": "f9e8bf8a89aff97ffc28fa765e0977743b266dfe2fd8719d90e183486576780b"
+    },
+    {
+      "name": "Strata_SH03_0153-0154.zip",
+      "bytes": 7296760,
+      "sha256": "8cc0f4f88401db3ba8b40ffe33a8723053bc3ef64d5725619732ec55a276a4f3"
+    },
+    {
+      "name": "Strata_SH03_0155-0156.zip",
+      "bytes": 7376952,
+      "sha256": "3a07bde0802a84e221fc7cfdbe98f8ebc10b8eb7b9d02fecb07e98836ddf7592"
+    },
+    {
+      "name": "Strata_SH03_0157-0158.zip",
+      "bytes": 7382280,
+      "sha256": "ba792a2b004af352ce2146adb210d17a5619a0f0fa84046289abd082e930e56e"
+    },
+    {
+      "name": "Strata_SH03_0159-0160.zip",
+      "bytes": 7384659,
+      "sha256": "9bcd069716ff177e773fbdc57b6393e8017f36b752799ecc047cb0ad0e4ac410"
+    },
+    {
+      "name": "Strata_SH03_0161-0162.zip",
+      "bytes": 7423463,
+      "sha256": "f2fdbc30c04d3032c16dd9b0e3aab07fec1e6bcb938755b8fc6c02d79fbb15d4"
+    },
+    {
+      "name": "Strata_SH03_0163-0164.zip",
+      "bytes": 7439761,
+      "sha256": "303c442115505407f2b9a8d09735c0dc09f71a436f1eee99f24a323ba12dcf3f"
+    },
+    {
+      "name": "Strata_SH03_0165-0166.zip",
+      "bytes": 7441165,
+      "sha256": "cba64b99585a3ee95007a0152916fa153600a62638860afc3dee68c8d1b750ae"
+    },
+    {
+      "name": "Strata_SH03_0167-0168.zip",
+      "bytes": 7400909,
+      "sha256": "69876a9043cebbc74bcd4d22d4f6dc5eb94e948afc67e1dfab0f6262504bea3b"
+    },
+    {
+      "name": "Strata_SH03_0169-0170.zip",
+      "bytes": 7427654,
+      "sha256": "4558ef4d815ede549f039b08afd39404cde2442acd8bd89ccf92c45e1f198d8e"
+    },
+    {
+      "name": "Strata_SH03_0171-0172.zip",
+      "bytes": 7397924,
+      "sha256": "47563e8c03479fea4fda512586158da10b3825ec8768d93ff8fde9ecdd65abd5"
+    },
+    {
+      "name": "Strata_SH03_0173-0174.zip",
+      "bytes": 7386418,
+      "sha256": "f422f3001360dd6a467db3f75ebf794ad293f4f65733d3ebca677409994b6eee"
+    },
+    {
+      "name": "Strata_SH03_0175-0176.zip",
+      "bytes": 7398258,
+      "sha256": "2924d5c344099c6eaf9036643e71fef0577550f7c881343c9cbf8955333926fe"
+    },
+    {
+      "name": "Strata_SH03_0177-0178.zip",
+      "bytes": 7417581,
+      "sha256": "23f32728d01d11f440ed5aaab571b9d9db393b148853b2adaa7d2ceceed5fdc6"
+    },
+    {
+      "name": "Strata_SH03_0179-0180.zip",
+      "bytes": 7449464,
+      "sha256": "5c4026cfd4bd6e64ab375679672fdd06e645f4adedf0313e2fca46e085dc119d"
+    },
+    {
+      "name": "Strata_SH03_0181-0182.zip",
+      "bytes": 7439072,
+      "sha256": "718019ff76050a56707e044b68c4ad7b41fb2f4ea7225ed7d2ec5f9f3a727126"
+    },
+    {
+      "name": "Strata_SH03_0183-0184.zip",
+      "bytes": 7454516,
+      "sha256": "8d17dc440cc20dedf7d7402169ae3c5959f098d93cd167cbbf5d407c701e51c1"
+    },
+    {
+      "name": "Strata_SH03_0185-0186.zip",
+      "bytes": 7484581,
+      "sha256": "fa1ff8e7f9ac7c8de0d7f053c7ea32b6fcf13cfcf1435dea30f5eba970df51a3"
+    },
+    {
+      "name": "Strata_SH03_0187-0188.zip",
+      "bytes": 7500943,
+      "sha256": "e035bcb454d4f7bc4a5da59525f048168931c43f18a96986cd89ca520b570402"
+    },
+    {
+      "name": "Strata_SH03_0189-0190.zip",
+      "bytes": 7530323,
+      "sha256": "0cd708a231b751e08b0f2b6267223f6d6314babadd60ea6e1145a8360d299059"
+    },
+    {
+      "name": "Strata_SH03_0191-0192.zip",
+      "bytes": 7552590,
+      "sha256": "af2cdbd04e7ea6c0522d923ccc6890fd10192662fe69a7923d5955d130d6a2c0"
+    },
+    {
+      "name": "Strata_SH03_0193-0194.zip",
+      "bytes": 7596557,
+      "sha256": "3f010e96f3556fe1e847b81d3bcb8bc1c3fcac72b280681cbabf657834578802"
+    },
+    {
+      "name": "Strata_SH03_0195-0196.zip",
+      "bytes": 7652554,
+      "sha256": "01c91d0fd8dc7cac950e5276f3e97bb495c06d16352f73893f922cad6051efc9"
+    },
+    {
+      "name": "Strata_SH03_0197-0198.zip",
+      "bytes": 7730751,
+      "sha256": "e96443b3da8c160d981c38ea77358099754bd6c1d86fa5e1e170617487948526"
+    },
+    {
+      "name": "Strata_SH03_0199-0200.zip",
+      "bytes": 7781728,
+      "sha256": "f5f5cf4c8dfe5fdff2c6a95c18075f1ba6fff0c7789d3c61b70b07afd71c5973"
+    },
+    {
+      "name": "Strata_SH03_0201-0202.zip",
+      "bytes": 7793046,
+      "sha256": "05659b764d41f95c24dbf5151f4255bc2156dfc149cfcf04b53495285cd616b6"
+    },
+    {
+      "name": "Strata_SH03_0203-0204.zip",
+      "bytes": 7775153,
+      "sha256": "9da17c299f738707a671875845824241ebdccfc5d5e080b7f473f2c06bd35380"
+    },
+    {
+      "name": "Strata_SH03_0205-0206.zip",
+      "bytes": 7787201,
+      "sha256": "d456f19fbe119393d6b4044af2d410a2c6bc2f6c9174bfb4190b5ae535528139"
+    },
+    {
+      "name": "Strata_SH03_0207-0208.zip",
+      "bytes": 7765758,
+      "sha256": "4b67c43bf026ccc8e5b460e51557b25a0f74ffb344f1b6a0a169001dd841f5d2"
+    },
+    {
+      "name": "Strata_SH03_0209-0210.zip",
+      "bytes": 7763586,
+      "sha256": "0d75f95b280912e4bd5dbbdce993d16f6cec663b0016cf1d9b680328f76cd8cd"
+    },
+    {
+      "name": "Strata_SH03_0211-0212.zip",
+      "bytes": 7739045,
+      "sha256": "23989be7d8982cccdcc265a68ae44f6d7fa85c8fea1ad4734b8a9b4a03bda7c7"
+    },
+    {
+      "name": "Strata_SH03_0213-0214.zip",
+      "bytes": 7697781,
+      "sha256": "b8f61b96bfa1c9c9c076c9f9e467ccbbbfc3ad9f4d78325efb3ccf3ad068ea2b"
+    },
+    {
+      "name": "Strata_SH03_0215-0216.zip",
+      "bytes": 7677640,
+      "sha256": "3f8949419c3856857e4c7612f3c2b1dee4d8448fd3768862b3516e71ac1ee7c6"
+    },
+    {
+      "name": "Strata_SH03_0217-0218.zip",
+      "bytes": 7682752,
+      "sha256": "1ad91bf04dcf19925f899b339457cc7d35257f211ab385f1ab865826db5c85b1"
+    },
+    {
+      "name": "Strata_SH03_0219-0220.zip",
+      "bytes": 7697594,
+      "sha256": "5057b6308bc38774e6e3c5d47a404c29cdba8671faea377955f0e5cbcc3ef63c"
+    },
+    {
+      "name": "Strata_SH03_0221-0222.zip",
+      "bytes": 7707643,
+      "sha256": "f47f525a703323b91429fee7f926a662850586ce68a99594b623ddda6f454a08"
+    },
+    {
+      "name": "Strata_SH03_0223-0224.zip",
+      "bytes": 7676133,
+      "sha256": "1f18cb64defaa83a5e8c786bbb326531eb923801dc6fd969688078975e2c8a4b"
+    },
+    {
+      "name": "Strata_SH03_0225-0226.zip",
+      "bytes": 7664594,
+      "sha256": "aebee41474aec674275d484f680109da0fc9b4f7e1310568305e59796bb0a03b"
+    },
+    {
+      "name": "Strata_SH03_0227-0228.zip",
+      "bytes": 7660083,
+      "sha256": "e85cc6ed8bef76228139812194004b4f167809053ef4cd209c824032acc2c4e0"
+    },
+    {
+      "name": "Strata_SH03_0229-0230.zip",
+      "bytes": 7657983,
+      "sha256": "38aab1a4cc395e976adc07a61b0e41b2e535bc9380708341c044c6c5b899acfe"
+    },
+    {
+      "name": "Strata_SH03_0231-0232.zip",
+      "bytes": 7656780,
+      "sha256": "440665f2196252098a2e2d64203b077f6c76e2c5909d74d847b29b27c66b87d3"
+    },
+    {
+      "name": "Strata_SH03_0233-0234.zip",
+      "bytes": 7656344,
+      "sha256": "f2b397781386c47da01b77ffc3bd2e9e4548e97bfb4658cf04394319fcfdba88"
+    },
+    {
+      "name": "Strata_SH03_0235-0236.zip",
+      "bytes": 7655745,
+      "sha256": "abe9d30574f4e4322aaf87a0f2335c2bd24666ecfce2531c77c36022dd28b655"
+    },
+    {
+      "name": "Strata_SH03_0237-0238.zip",
+      "bytes": 7654940,
+      "sha256": "cd1bf4fbb3f5701b52e1125025f2bf3a6d0176160bb8bb653ffeee0746808d8d"
+    },
+    {
+      "name": "Strata_SH03_0239-0240.zip",
+      "bytes": 7654992,
+      "sha256": "f0f87d18bbc1865708167198ed88e28f151735ec39b02049d01b7519edbe6182"
+    }
+  ]
+}

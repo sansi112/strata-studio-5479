@@ -1,0 +1,6 @@
+﻿对象,来源,使用方式,许可与证据,署名
+模型、界面、场景、音效,本批按题制作,工程内置或本片合成,见源工程、音轨与 contract_files.csv,无外部署名要求
+Blender 4.5.3 LTS / Bfont,Blender 内建,建模、渲染、剪辑及内建字体引用，不分发软件或字体文件,https://www.blender.org/about/license/,保留上游许可
+FFmpeg,编码工具,未分发可执行文件,https://ffmpeg.org/legal.html,按工具许可
+预览时间码,Windows Consolas,仅渲染为联系表像素，无字体文件,https://learn.microsoft.com/en-us/typography/fonts/font-faq,不附字体
+第三方模型、音乐、图片、HDRI,无,无,无第三方内容许可附件,无

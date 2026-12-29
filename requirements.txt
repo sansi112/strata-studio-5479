@@ -1,0 +1,2 @@
+numpy==2.3.5
+imagecodecs==2026.11.11

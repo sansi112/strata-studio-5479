@@ -1,0 +1,4 @@
+﻿shot,start_frame,end_frame,local_in,local_out,start_tc,end_tc,seconds,project,sequence,preview,contact,action
+SH01,1,240,1,240,00:00:00:00,00:00:09:23,10,01_project/SH01.blend,04_render/SH01/,08_preview/SH01.mp4,08_preview/SH01.jpg,从三摄和外屏特写拉开，手机升起，镜头组沿背面法线退出，侧键脱开。
+SH02,241,480,1,240,00:00:10:00,00:00:19:23,10,01_project/SH02.blend,04_render/SH02/,08_preview/SH02.mp4,08_preview/SH02.jpg,后盖与内屏前后分离，屏幕向两边让开，露出双电池、逻辑板、中框及铰链。
+SH03,481,720,1,240,00:00:20:00,00:00:29:23,10,01_project/SH03.blend,04_render/SH03/,08_preview/SH03.mp4,08_preview/SH03.jpg,中框先回到轴线，显示层与供电层合并，后盖、按键、相机复位，内屏正面收尾。

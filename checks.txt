@@ -1,0 +1,24 @@
+$ python verify.py Strata
+Windows 10 AMD64 Python 3.12.16 FFmpeg 9.0.2-essentials_build-www.gyan.dev
+PASS SHA-256 759 files excluding SHA256SUMS.txt, exact path set
+PASS 720 PNG 1920x1080 RGB16, SH01-SH03 0001-0240, chunk CRCs
+PASS manifest, shot list, 3 Blender 4.5 scene headers + 1 edit header
+PASS Foley.wav PCM16 stereo 48000 Hz, 1440000 samples/channel
+PASS Strata_v1.0.mp4 1920x1080 H.264 24fps 720 frames 30s AAC stereo 48000 Hz
+PASS 3 shot previews + 10s trial + 30s review, 1680 frames decoded with audio
+PASS Motion.json 720 rows, 11 controls, restored matrix max component error 0
+PASS 9 timecodes + comparisons, reported max MAE at 480w render 0.01341, MP4 0.84575
+PASS Strata #5479 package checks
+
+$ blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P reopen.py -- Strata
+PASS SH01 meshes 244 materials 17 bones 11 camera keys 5 cache 0 241 Cycles 8 AgX
+PASS SH02 meshes 244 materials 17 bones 11 camera keys 4 cache 0 241 Cycles 8 AgX
+PASS SH03 meshes 244 materials 17 bones 11 camera keys 6 cache 0 241 Cycles 8 AgX
+PASS VSE 3 x 240 images + 720 frames of audio, relative paths, 1920x1080 24fps
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+Read blend: "F:\BB547x\5479\restore_check\Strata\01_project\SH01.blend"
+Read blend: "F:\BB547x\5479\restore_check\Strata\01_project\SH02.blend"
+Read blend: "F:\BB547x\5479\restore_check\Strata\01_project\SH03.blend"
+Read blend: "F:\BB547x\5479\restore_check\Strata\05_edit\Master.blend"
+
+Blender quit

@@ -1,0 +1,7 @@
+﻿核对项,查验入口,方法
+题材及动作,07_output/Strata_v1.0.mp4,逐镜对照 shotlist.csv
+可编辑性,01_project 与 05_edit,查看骨骼、相机曲线、材质及剪辑轨道
+缓存,03_cache/README.md,检查 0–241 帧内嵌烘焙状态
+帧数和规格,04_render 与 08_preview/Checks,验证 720 个 RGB16 文件及同帧对照
+权利,rights.md、contract_files.csv、third_party.csv,核对来源、约定用途与签署状态
+结算,candidates.csv,30 秒 × 25 元，待客户确认
